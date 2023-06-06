@@ -1,1 +1,1 @@
-This game uses JavaScript to load script from local txt files by using buttons. Each file contains a function to make a scene or other content.
+This game uses JavaScript to load script from local js files by using buttons. Each file contains a function to make a scene or other content.
