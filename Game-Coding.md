@@ -8,12 +8,12 @@ SCENES
 
 Most scenes will add text content to the "t" variable and navigator content to the "n" variable. The variables will be run through eval before it is displayed as text. This allows for the data to be more compressed. There are functions for making some html elements with less effort. A scene looks something like this:
 
-function(){
-    let button = btn('button name',"button script")
-    t=`This is the text for the scene.`
-    n=`Press this button to go to the next scene --> ${button}`
-    end()
-}
+    function(){
+        let button = btn("button name','button script")
+        t=\`This is the text for the scene.\`
+        n=\`Press this button to go to the next scene --> ${button}\`
+        end()
+    }
 
 FORMAT
 
