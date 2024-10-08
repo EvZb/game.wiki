@@ -8,4 +8,4 @@ The game code explained      -->[Here](https://github.com/EvZb/game/wiki/Game-Co
 
 The game content explained -->[Here](https://github.com/EvZb/game/wiki/Game-Content)
 
-The game setting explained -->[Here](https://github.com/EvZb/game/wiki/Game-Story)
+The game setting explained -->[Here](https://github.com/EvZb/game/wiki/Game-Setting)
