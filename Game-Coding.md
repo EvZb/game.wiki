@@ -10,8 +10,8 @@ Most scenes will add text content to the "t" variable and navigator content to t
 
     function(){
         let button = btn("button name','button script")
-        t=\`This is the text for the scene.\`
-        n=\`Press this button to go to the next scene --> ${button}\`
+        t=`This is the text for the scene.`
+        n=`Press this button to go to the next scene --> ${button}`
         end()
     }
 
@@ -19,7 +19,7 @@ FORMAT
 
 Currently, the formatting for the code looks something like this:
 
-function($a,$b){let $1=value1; let $2=value2}
+    function($a,$b){let $1=value1; let $2=value2}
 
 -local variables/function parameters use a '$' in front of the name
 -function parameters use letters starting with a and function variables use a number (this is mostly because I am keeping it short)
